@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parlak Clean</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: #f4f6f9;
+  margin: 0;
+}
+
+header {
+  background: #0f172a;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+}
+
+button {
+  background: #0ea5e9;
+  color: white;
+  border: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Parlak Clean</h2>
+<p>نظام إدارة خدمات التنظيف</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h3>إضافة مشروع</h3>
+<input id="name" placeholder="اسم المشروع">
+<input id="location" placeholder="الموقع">
+<button onclick="save()">حفظ</button>
+</div>
+
+<div class="card">
+<h3>Checklist</h3>
+<label><input type="checkbox"> تم التنظيف</label><br>
+<label><input type="checkbox"> تم الفحص</label>
+</div>
+
+<div class="card">
+<h3>المشاريع</h3>
+<ul id="list"></ul>
+</div>
+
+</div>
+
+<script>
+function save(){
+  let name = document.getElementById("name").value;
+  let list = document.getElementById("list");
+
+  let li = document.createElement("li");
+  li.innerText = name;
+
+  list.appendChild(li);
+}
+</script>
+
+</body>
+</html>
